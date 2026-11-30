@@ -7,12 +7,10 @@
 <body>
 <h1> Welcometo my Home</h1>
 <!--{{Product1}}-->
-
-
 <!--{{Products}}-->
 
 {% for i in Products %}
-<h3>{{i.name}}</h3>
+<a href="{% url 'product_name' i.id %}"><h3>{{i.name}}</h3></a>
 {{i.price}}
 {% endfor%}
 </body>

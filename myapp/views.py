@@ -14,3 +14,7 @@ def home(request):
 def about(request):
     return HttpResponse("About")
 
+def get_product(request,id):
+    product=Product.objects.get(id=id)
+    return render(request,'product.html',{'p':product})
+
