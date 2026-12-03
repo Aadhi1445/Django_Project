@@ -5,7 +5,7 @@
     <title>Title</title>
 </head>
 <body>
-<h1> Welcometo my Home</h1>
+<h1> Welcome to my Home</h1>
 <!--{{Product1}}-->
 <!--{{Products}}-->
 
@@ -13,5 +13,8 @@
 <a href="{% url 'product_name' i.id %}"><h3>{{i.name}}</h3></a>
 {{i.price}}
 {% endfor%}
+<br>
+<br>
+<a href="{% url 'add_product' %}"><button> Add Product</button></a>
 </body>
 </html>

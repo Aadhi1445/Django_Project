@@ -8,5 +8,9 @@
 <h3>{{p.name}}</h3>
 <span>Category : {{p.category}}</span>
 <p>Price : {{p.price}}</p>
+<a href="{% url 'edit_product' p.id %}"><button> Edit Product</button></a>
+<a href="{% url 'delete_product' p.id %}"><button> Delete Product</button></a>
+
+
 </body>
 </html>
