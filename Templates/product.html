@@ -1,10 +1,6 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
+{% extends 'base.html' %}
+
+{% block content %}
 <h3>{{p.name}}</h3>
 <span>Category : {{p.category}}</span>
 <p>Price : {{p.price}}</p>
@@ -12,5 +8,4 @@
 <a href="{% url 'delete_product' p.id %}"><button> Delete Product</button></a>
 
 
-</body>
-</html>
+{% endblock %}
