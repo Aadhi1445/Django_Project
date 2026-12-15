@@ -5,7 +5,7 @@
 <!--{{Product1}}-->
 <!--{{Products}}-->
 
-{% for i in Products %}
+{% for i in products %}
 <a href="{% url 'product_name' i.id %}"><h3>{{i.name}}</h3></a>
 {{i.price}}
 {% endfor%}
